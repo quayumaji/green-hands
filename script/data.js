@@ -15,11 +15,9 @@ const GH_DATA = {
     "mega-fries": { image: "../images/image-3.jpeg", alt: "Loaded fries topped with melted cheese, bacon, and green onions", label: "Mega Fries" },
     about: { image: "", alt: "The Green Hands family and restaurant kitchen", label: "Your restaurant or kitchen photo" },
     galleryInterior: { image: "", alt: "Inside Green Hands African Restaurant", label: "Restaurant interior" },
-    galleryJollof: { image: "", alt: "A plate of Green Hands Jollof Rice", label: "Jollof Rice" },
-    galleryCommunity: { image: "", alt: "Friends and family enjoying a meal at Green Hands", label: "Community & guests" },
-    galleryOfada: { image: "", alt: "Ofada Rice and Ofada Stew, served at Green Hands", label: "Ofada Rice & Stew" },
+    galleryJollof: { image: "../images/image-8.jpeg", alt: "A plate of Green Hands Jollof Rice", label: "Jollof Rice" },
+    galleryOfada: { image: "../images/image-9.jpeg", alt: "Ofada Rice and Ofada Stew, served at Green Hands", label: "Ofada Rice & Stew" },
     galleryKitchen: { image: "", alt: "A freshly prepared meal from the Green Hands kitchen", label: "Fresh from our kitchen" },
-    galleryGathering: { image: "", alt: "A community gathering at Green Hands African Restaurant", label: "Community gathering" }
   },
   menu: [
     { id: "mega-fries", name: "Mega Fries", category: "fast-food", price: 1499, description: "Fried French fries baked with melted cheddar, mozzarella, and crispy bacon.", photo: { image: "../images/image-3.jpeg", alt: "Loaded fries topped with melted cheese, bacon, and green onions", label: "Photo of Mega Fries" }, tags: [] },
@@ -35,7 +33,7 @@ const GH_DATA = {
     { id: "efo-riro", name: "Spinach / Efo Riro", category: "swallow", price: 1700, description: "Spinach simmered with palm oil, onion, pepper, smoked fish, crayfish, beef, tripe, and iru.", photo: { image: "../images/image-13.jpeg", alt: "Spinach Efo Riro simmered with peppers and assorted meats", label: "Spinach / Efo Riro" }, tags: ["Spicy"], choices: [{ name: "Swallow", values: ["Fufu / Okele", "Amala / Yam", "Eba / Garri", "Poundo yam"] }, { name: "Protein", values: ["Beef", "Chicken", "Turkey", "Fish"] }] },
     { id: "moin-moin", name: "Moin Moin", category: "extras", price: 500, description: "A savory, steamed bean pudding.", photo: { image: "../images/image-15.jpeg", alt: "Steamed Moin Moin bean pudding wrapped in leaves", label: "Moin Moin" }, tags: [] },
     { id: "plantain", name: "Plantain / Dodo", category: "extras", price: 299, description: "Sweet plantains, fried until golden.", photo: { image: "../images/image-14.jpeg", alt: "Golden fried plantain slices", label: "Plantain / Dodo" }, tags: ["Vegetarian"] },
-    { id: "beans", name: "Beans", category: "extras", price: 399, description: "A hearty side of beans.", photo: { image: "", alt: "A side of beans", label: "Photo of Beans" }, tags: ["Vegetarian"] },
+    { id: "beans", name: "Beans", category: "extras", price: 399, description: "A hearty side of beans.", photo: { image: "../images/image-20.jpeg", alt: "A side of beans", label: "Photo of Beans" }, tags: ["Vegetarian"] },
     { id: "iyan", name: "Iyan", category: "extras", price: 199, description: "Pounded yam.", photo: { image: "../images/image-18.jpeg", alt: "White pounded yam being stirred in a bowl", label: "Iyan" }, tags: ["Vegetarian"] },
     { id: "amala", name: "Amala", category: "extras", price: 199, description: "A soft, traditional yam-flour swallow.", photo: { image: "../images/image-16.jpeg", alt: "Portions of Amala, a traditional yam-flour swallow", label: "Amala" }, tags: ["Vegetarian"] },
     { id: "eba", name: "Eba", category: "extras", price: 199, description: "A classic garri swallow.", photo: { image: "../images/image-17.jpeg", alt: "Golden Eba portions served on a plate", label: "Eba" }, tags: ["Vegetarian"] },
@@ -48,7 +46,7 @@ const GH_DATA = {
     { id: "swallow", title: "Soups & swallow", intro: "Choose your swallow and protein to make it your own." },
     { id: "extras", title: "Extras", intro: "A little something extra for the table." }
   ],
-  gallery: ["galleryInterior", "galleryJollof", "galleryCommunity", "galleryOfada", "galleryKitchen", "galleryGathering"]
+  gallery: ["galleryInterior", "galleryJollof", "galleryOfada", "galleryKitchen"]
 };
 
 if (typeof window !== "undefined") window.GH_DATA = GH_DATA;
