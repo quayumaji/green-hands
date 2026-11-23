@@ -13,18 +13,24 @@ const GH_DATA = {
     jollof: { image: "../images/image-8.jpeg", alt: "Jollof rice cooked with red and green peppers", label: "Jollof Rice" },
     egusi: { image: "../images/image-12.jpeg", alt: "Egusi soup with leafy greens and assorted meats", label: "Egusi" },
     "mega-fries": { image: "../images/image-3.jpeg", alt: "Loaded fries topped with melted cheese, bacon, and green onions", label: "Mega Fries" },
-    about: { image: "", alt: "The Green Hands family and restaurant kitchen", label: "Your restaurant or kitchen photo" },
-    galleryInterior: { image: "", alt: "Inside Green Hands African Restaurant", label: "Restaurant interior" },
-    galleryJollof: { image: "../images/image-8.jpeg", alt: "A plate of Green Hands Jollof Rice", label: "Jollof Rice" },
-    galleryOfada: { image: "../images/image-9.jpeg", alt: "Ofada Rice and Ofada Stew, served at Green Hands", label: "Ofada Rice & Stew" },
-    galleryKitchen: { image: "", alt: "A freshly prepared meal from the Green Hands kitchen", label: "Fresh from our kitchen" },
+    about: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%286%29.jpeg", alt: "Dining area inside Green Hands African Restaurant", label: "Inside Green Hands" },
+    galleryDiningRoom: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.56.jpeg", alt: "Wide view of the Green Hands dining room with colorful chairs and tables", label: "A seat for everyone" },
+    galleryDiningNook: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.56%20%281%29.jpeg", alt: "A dining table and round mirror in the Green Hands dining room", label: "A cozy corner" },
+    galleryMirrorNook: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.56%20%282%29.jpeg", alt: "A warm-toned table and mirror in the restaurant", label: "Gather around" },
+    galleryWallArt: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%281%29.jpeg", alt: "Wall art and a table in the Green Hands dining area", label: "Thoughtful details" },
+    galleryMirrorDetails: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%282%29.jpeg", alt: "Decorative mirror and dining table inside Green Hands", label: "A place to settle in" },
+    galleryDiningDetails: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%283%29.jpeg", alt: "Dining tables and decorative mirrors in the restaurant", label: "Made for sharing" },
+    galleryLongTable: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%284%29.jpeg", alt: "A long dining table beneath the restaurant's wall decor", label: "Room for one more" },
+    gallerySeating: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%285%29.jpeg", alt: "Comfortable seating and tables in the Green Hands dining room", label: "Make yourself at home" },
+    galleryTealChairs: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%286%29.jpeg", alt: "Teal chairs and a large decorative mirror in the dining room", label: "A pop of color" },
+    galleryOrangeChairs: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20%287%29.jpeg", alt: "Bright orange chairs around a dining table at Green Hands", label: "Come on in" },
   },
   menu: [
     { id: "mega-fries", name: "Mega Fries", category: "fast-food", price: 1499, description: "Fried French fries baked with melted cheddar, mozzarella, and crispy bacon.", photo: { image: "../images/image-3.jpeg", alt: "Loaded fries topped with melted cheese, bacon, and green onions", label: "Photo of Mega Fries" }, tags: [] },
     { id: "chicken-wings", name: "Chicken Wings", category: "fast-food", price: 799, description: "Fried chicken wings tossed with your choice of BBQ or buffalo sauce.", photo: { image: "../images/image-4.jpeg", alt: "Seasoned chicken wings grilling over charcoal", label: "Photo of Chicken Wings" }, tags: [], choices: [{ name: "Sauce", values: ["BBQ", "Buffalo"] }] },
     { id: "shawarma", name: "Shawarma", category: "fast-food", price: 1499, description: "Chicken with cabbage, carrot, mayonnaise, ketchup, and lemon juice.", photo: { image: "../images/image-5.jpeg", alt: "Chicken shawarma wraps filled with chicken, vegetables, and creamy sauce", label: "Photo of Chicken Shawarma" }, tags: [] },
     { id: "quesadillas", name: "Quesadillas", category: "fast-food", price: 1499, description: "Cheddar cheese with your choice of chicken or steak, served with sour cream and salsa.", photo: { image: "../images/image-6.jpeg", alt: "Stacked quesadillas with melted cheese, peppers, and a savory filling", label: "Photo of Quesadillas" }, tags: [], choices: [{ name: "Protein", values: ["Chicken", "Steak"] }] },
-    { id: "vegetable-quesadillas", name: "Vegetable Quesadillas", category: "fast-food", price: 1499, description: "Cheddar, tomatoes, onions, green and red peppers, served with sour cream and salsa. (Menu description also lists chicken; please confirm ingredients.)", photo: { image: "../images/image-7.jpeg", alt: "Vegetable quesadillas stacked with peppers, corn, beans, and melted cheese", label: "Photo of Vegetable Quesadillas" }, tags: ["Vegetarian? · please confirm"] },
+    { id: "vegetable-quesadillas", name: "Vegetable Quesadillas", category: "fast-food", price: 1499, description: "Cheddar, tomatoes, onions, green and red peppers, served with sour cream and salsa. (Menu description also lists chicken; please confirm ingredients.)", photo: { image: "../images/green-hands-image/WhatsApp%20Image%202026-11-23%20at%2014.27.23.jpeg", alt: "Stacked vegetable quesadillas filled with cheese and vegetables", label: "Photo of Vegetable Quesadillas" }, tags: ["Vegetarian? · please confirm"] },
     { id: "jollof-rice", name: "Jollof Rice", category: "rice", price: 1600, description: "Rice cooked with fresh tomatoes, tomato paste, pepper, onions, chicken broth, bouillon, and oil. Served with plantains and your choice of protein.", photo: { image: "../images/image-8.jpeg", alt: "Jollof rice cooked with red and green peppers", label: "Photo of Jollof Rice" }, tags: [], choices: [{ name: "Protein", values: ["Beef", "Stew chicken", "Fried chicken", "Fried turkey", "Stew turkey", "Fried fish", "Stew fish", "Assorted goat meat"] }] },
     { id: "ofada-rice", name: "Ofada Rice & Ofada Stew", category: "rice", price: 1900, description: "Ofada rice with assorted meats, red and green pepper, palm oil, scotch bonnet, dried fish, crayfish, and locust beans. Served with plantains.", photo: { image: "../images/image-9.jpeg", alt: "Ofada rice served with spicy stew, assorted meats, and an egg", label: "Ofada Rice & Stew" }, tags: ["Spicy"] },
     { id: "wings-fish-fries", name: "Wings or Fish Fillet with Fries", category: "rice", price: 1600, description: "Seasoned fries served with your choice of chicken wings or fish fillet.", photo: { image: "../images/image-10.jpeg", alt: "Golden fried fish fillet served with seasoned fries", label: "Photo of Wings or Fish with Fries" }, tags: [], choices: [{ name: "Choose one", values: ["Chicken wings", "Fish fillet"] }] },
@@ -46,7 +52,7 @@ const GH_DATA = {
     { id: "swallow", title: "Soups & swallow", intro: "Choose your swallow and protein to make it your own." },
     { id: "extras", title: "Extras", intro: "A little something extra for the table." }
   ],
-  gallery: ["galleryInterior", "galleryJollof", "galleryOfada", "galleryKitchen"]
+  gallery: ["galleryDiningRoom", "galleryDiningNook", "galleryMirrorNook", "galleryWallArt", "galleryMirrorDetails", "galleryDiningDetails", "galleryLongTable", "gallerySeating", "galleryTealChairs", "galleryOrangeChairs"]
 };
 
 if (typeof window !== "undefined") window.GH_DATA = GH_DATA;

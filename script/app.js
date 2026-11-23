@@ -118,7 +118,7 @@
     if (!host) return;
     host.innerHTML = data.gallery.map(function (key, index) {
       const photo = data.photos[key];
-      return '<li><button class="gallery-tile reveal" type="button" data-gallery-photo="' + escapeHtml(key) + '" aria-label="Open photo: ' + escapeHtml(photo.label) + '">' + photoMarkup(photo, index === 0 ? "landscape" : "dish", "") + '<span class="gallery-tile-label">' + escapeHtml(photo.label) + '<span aria-hidden="true">↗</span></span></button></li>';
+      return '<li><button class="gallery-tile reveal" type="button" data-gallery-photo="' + escapeHtml(key) + '" aria-label="Open photo: ' + escapeHtml(photo.label) + '">' + photoMarkup(photo, index === 0 ? "landscape" : "dish", "", false) + '<span class="gallery-tile-label">' + escapeHtml(photo.label) + '<span aria-hidden="true">↗</span></span></button></li>';
     }).join("");
   }
 
@@ -309,11 +309,28 @@
     const toggle = document.querySelector(".mobile-menu-toggle");
     const nav = document.querySelector(".main-nav");
     if (!toggle || !nav) return;
+    function setExpanded(expanded, restoreFocus) {
+      toggle.setAttribute("aria-expanded", String(expanded));
+      toggle.setAttribute("aria-label", expanded ? "Close navigation menu" : "Open navigation menu");
+      nav.classList.toggle("nav-open", expanded);
+      if (restoreFocus) toggle.focus();
+    }
     toggle.addEventListener("click", function () {
       const expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!expanded));
-      toggle.setAttribute("aria-label", expanded ? "Open navigation menu" : "Close navigation menu");
-      nav.classList.toggle("nav-open", !expanded);
+      setExpanded(!expanded, false);
+    });
+    nav.addEventListener("click", function (event) {
+      if (event.target instanceof Element && event.target.closest("a")) setExpanded(false, false);
+    });
+    document.addEventListener("click", function (event) {
+      if (toggle.getAttribute("aria-expanded") !== "true" || !(event.target instanceof Element)) return;
+      if (!nav.contains(event.target) && !toggle.contains(event.target)) setExpanded(false, false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        event.preventDefault();
+        setExpanded(false, true);
+      }
     });
   }
   function setupReveals() {
@@ -322,6 +339,7 @@
       elements.forEach(function (element) { element.classList.add("is-visible"); });
       return;
     }
+    document.documentElement.classList.add("reveal-ready");
     const observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
