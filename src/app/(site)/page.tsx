@@ -145,7 +145,7 @@ export default async function HomePage() {
       </Reveal>
 
       <section className="hours-strip" aria-labelledby="hours-title">
-        <div className="container hours-strip-inner">
+        <Reveal className="container hours-strip-inner">
           <h2 className="eyebrow" id="hours-title">
             Come see us
           </h2>
@@ -160,7 +160,7 @@ export default async function HomePage() {
           <Link className="text-link" href="/contact#map-title">
             Get directions <span aria-hidden="true">→</span>
           </Link>
-        </div>
+        </Reveal>
       </section>
     </>
   );

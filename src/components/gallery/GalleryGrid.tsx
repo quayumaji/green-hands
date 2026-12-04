@@ -42,7 +42,7 @@ export function GalleryGrid({ images, categories }: { images: GalleryImage[]; ca
       ) : (
         <ul className="gallery-grid" aria-label="Green Hands photo gallery">
           {visible.map((img, i) => (
-            <Reveal as="li" key={img.id} index={i % 4}>
+            <Reveal as="li" key={`${filter}-${img.id}`} index={i % 4}>
               <button className="gallery-tile" type="button" onClick={() => setOpen(img)} aria-label={`Open photo: ${img.caption || img.alt}`}>
                 <Photo src={img.url} alt={img.alt} ratio={i === 0 ? "landscape" : "dish"} sizes="(min-width: 680px) 33vw, 50vw" />
                 <span className="gallery-tile-label">

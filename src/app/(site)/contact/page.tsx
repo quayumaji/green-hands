@@ -105,23 +105,23 @@ export default async function ContactPage() {
             {r.address.city}, {r.address.state} {r.address.postalCode}
           </p>
         </Reveal>
-        <div className="container map-frame">
+        <Reveal className="container map-frame">
           <iframe
             title="Map showing Green Hands African Restaurant in Glen Burnie, Maryland"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen
-            src={`https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed`}
+            src={`https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
           />
-        </div>
-        <div className="container map-location-actions">
+        </Reveal>
+        <Reveal className="container map-location-actions" index={1}>
           <p>
             Map not loading?{" "}
             <a className="text-link" target="_blank" rel="noopener noreferrer" href={mapsSearchUrl(mapQuery)}>
               Open this location in Google Maps ↗
             </a>
           </p>
-        </div>
+        </Reveal>
       </section>
     </>
   );
