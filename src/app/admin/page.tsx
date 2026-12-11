@@ -55,7 +55,7 @@ export default function BoardPage() {
   }, [orders]);
 
   async function transition(order: AdminOrder, status: OrderStatus) {
-    if (status === "cancelled" && !window.confirm(`Cancel order ${order.orderNumber}? The customer has already paid; refund it in Stripe afterwards.`)) return;
+    if (status === "cancelled" && !window.confirm(`Cancel order ${order.orderNumber}? The customer has already paid; refund it in Clover or Stripe afterwards.`)) return;
     setBusyId(order.id);
     try {
       const updated = await guard(setOrderStatus(order.id, status));
