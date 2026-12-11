@@ -42,7 +42,7 @@ Fonts load through `next/font/google` with `display: swap`; the CSS variables fa
 
 - `.container`: `min(1160px, 100% - 40px)`; 64px gutters from 680px.
 - `.section-pad`: 78px vertical, 94px from 680px.
-- Breakpoints: `680px` (two-column layouts, desktop nav), `1020px` (three-column menu grid, stacked menu cards), `1200px` (hero line no-wrap), `max-width: 360px` (tighter header), `hover: none` (no lift effects on touch).
+- Breakpoints: `680px` (two-column layouts), `820px` (desktop nav), `1020px` (three-column menu grid, stacked menu cards), `1200px` (hero line no-wrap), `max-width: 360px` (tighter header), `hover: none` (no lift effects on touch).
 - Menu grid: 1 column → 2 → 3; cards always stack the square photo above the text so the dish stays large.
 - Gallery: 2 columns with the first tile full-width → 3 columns with the first tile spanning 2×2.
 

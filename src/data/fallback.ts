@@ -112,7 +112,7 @@ export const FALLBACK_MENU: Menu = {
         item("fallback-fast-food", "chicken-wings", "Chicken Wings", 799, "Fried chicken wings tossed with your choice of BBQ or buffalo sauce.", "/images/image-4.jpeg", "Seasoned chicken wings grilling over charcoal", { optionGroups: [group("Sauce", ["BBQ", "Buffalo"])] }),
         item("fallback-fast-food", "shawarma", "Shawarma", 1499, "Chicken with cabbage, carrot, mayonnaise, ketchup, and lemon juice.", "/images/image-5.jpeg", "Chicken shawarma wraps filled with chicken, vegetables, and creamy sauce"),
         item("fallback-fast-food", "quesadillas", "Quesadillas", 1499, "Cheddar cheese with your choice of chicken or steak, served with sour cream and salsa.", "/images/image-6.jpeg", "Stacked quesadillas with melted cheese, peppers, and a savory filling", { optionGroups: [group("Protein", ["Chicken", "Steak"])] }),
-        item("fallback-fast-food", "vegetable-quesadillas", "Vegetable Quesadillas", 1499, "Cheddar, tomatoes, onions, green and red peppers, served with sour cream and salsa.", "/images/image-7.jpeg", "Vegetable quesadillas stacked with peppers, corn, beans, and melted cheese", { dietaryLabels: ["vegetarian"] }),
+        item("fallback-fast-food", "vegetable-quesadillas", "Vegetable Quesadillas", 1499, "Cheddar, tomatoes, onions, green and red peppers, served with sour cream and salsa.", "/images/WhatsApp Image 2026-11-23 at 14.27.23.jpeg", "Vegetable quesadillas stacked with peppers and melted cheese", { dietaryLabels: ["vegetarian"] }),
       ],
     },
     {
@@ -188,5 +188,5 @@ export const SITE_PHOTOS = {
   jollof: { src: "/images/image-8.jpeg", alt: "Jollof rice cooked with red and green peppers", label: "Jollof Rice" },
   egusi: { src: "/images/image-12.jpeg", alt: "Egusi soup with leafy greens and assorted meats", label: "Egusi" },
   megaFries: { src: "/images/image-3.jpeg", alt: "Loaded fries topped with melted cheese, bacon, and green onions", label: "Mega Fries" },
-  about: { src: "", alt: "The Green Hands family and restaurant kitchen", label: "Your restaurant or kitchen photo" },
+  about: { src: "/images/adrian-kusznirewicz-5p39gxIq2oE-unsplash.jpg", alt: "A cook preparing food in a restaurant kitchen", label: "Behind the scenes in the kitchen" },
 };
