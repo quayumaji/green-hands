@@ -67,7 +67,7 @@ const customerSchema = new Schema(
 
 const paymentSchema = new Schema(
   {
-    provider: { type: String, enum: ['stripe', 'mock'], required: true },
+    provider: { type: String, enum: ['stripe', 'clover', 'mock'], required: true },
     checkoutSessionId: { type: String, index: true },
     paymentIntentId: { type: String },
     status: { type: String, enum: ['unpaid', 'paid', 'failed', 'refunded'], default: 'unpaid', required: true },

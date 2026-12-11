@@ -21,7 +21,13 @@ const schema = z
     ADMIN_EMAIL: z.string().email().optional(),
     ADMIN_PASSWORD: z.string().min(6).optional(),
 
-    PAYMENTS_PROVIDER: z.enum(['stripe', 'mock']).default('mock'),
+    PAYMENTS_PROVIDER: z.enum(['clover', 'stripe', 'mock']).default('mock'),
+    CLOVER_ENVIRONMENT: z.enum(['sandbox', 'production']).default('sandbox'),
+    CLOVER_MERCHANT_ID: z.string().optional(),
+    CLOVER_PRIVATE_TOKEN: z.string().optional(),
+    CLOVER_WEBHOOK_SECRET: z.string().optional(),
+    /** Override the Clover API host (normally derived from CLOVER_ENVIRONMENT). */
+    CLOVER_API_BASE: z.string().url().optional(),
     STRIPE_SECRET_KEY: z.string().optional(),
     STRIPE_WEBHOOK_SECRET: z.string().optional(),
     TAX_RATE: z.coerce.number().min(0).max(1).default(0.06),
@@ -46,6 +52,11 @@ const schema = z
     if (env.PAYMENTS_PROVIDER === 'stripe') {
       if (!env.STRIPE_SECRET_KEY) ctx.addIssue({ code: 'custom', path: ['STRIPE_SECRET_KEY'], message: 'required when PAYMENTS_PROVIDER=stripe' });
       if (!env.STRIPE_WEBHOOK_SECRET) ctx.addIssue({ code: 'custom', path: ['STRIPE_WEBHOOK_SECRET'], message: 'required when PAYMENTS_PROVIDER=stripe' });
+    }
+    if (env.PAYMENTS_PROVIDER === 'clover') {
+      for (const key of ['CLOVER_MERCHANT_ID', 'CLOVER_PRIVATE_TOKEN', 'CLOVER_WEBHOOK_SECRET'] as const) {
+        if (!env[key]) ctx.addIssue({ code: 'custom', path: [key], message: 'required when PAYMENTS_PROVIDER=clover' });
+      }
     }
     if (env.NODE_ENV === 'production' && env.PAYMENTS_PROVIDER === 'mock') {
       ctx.addIssue({ code: 'custom', path: ['PAYMENTS_PROVIDER'], message: 'mock payments are not allowed in production' });

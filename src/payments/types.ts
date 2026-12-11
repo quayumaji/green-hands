@@ -10,6 +10,6 @@ export interface CheckoutSession {
 }
 
 export interface PaymentProvider {
-  readonly name: 'stripe' | 'mock';
+  readonly name: 'stripe' | 'clover' | 'mock';
   createCheckout(order: OrderDoc): Promise<CheckoutSession>;
 }

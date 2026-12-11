@@ -12,7 +12,22 @@ Copy `.env.example` to `.env`. Values are validated at startup by `src/config/en
 
 After pointing at the new database, run `npm run seed` once to load the menu, gallery and admin user.
 
-### Payments (Stripe Checkout)
+### Payments (Clover Hosted Checkout)
+
+The restaurant uses Clover. What they send us and where to find it is in [CLOVER_SETUP.md](CLOVER_SETUP.md).
+
+| Variable | Value |
+| --- | --- |
+| `PAYMENTS_PROVIDER` | `clover` |
+| `CLOVER_ENVIRONMENT` | `sandbox` (test merchant) or `production` |
+| `CLOVER_MERCHANT_ID` | Merchant ID from Ecommerce API Tokens |
+| `CLOVER_PRIVATE_TOKEN` | Private token of type "Hosted checkout" |
+| `CLOVER_WEBHOOK_SECRET` | Signing secret from Hosted Checkout → Webhook |
+| `CLOVER_API_BASE` | Optional host override |
+
+Webhook URL to give the restaurant: `https://<api-host>/api/webhooks/clover`.
+
+### Payments (Stripe Checkout, alternative)
 
 | Variable | Example | Where to get it |
 | --- | --- | --- |
@@ -86,9 +101,9 @@ Opening hours themselves live in `src/config/restaurant.ts`.
 ## Minimal production checklist
 
 1. MongoDB Atlas cluster → `MONGODB_URI`; run `npm run seed`.
-2. Stripe account → `STRIPE_SECRET_KEY`, webhook endpoint → `STRIPE_WEBHOOK_SECRET`, `PAYMENTS_PROVIDER=stripe`.
+2. Clover → `CLOVER_MERCHANT_ID`, `CLOVER_PRIVATE_TOKEN`, `CLOVER_WEBHOOK_SECRET`, `PAYMENTS_PROVIDER=clover` (see CLOVER_SETUP.md).
 3. Brevo → `EMAIL_TRANSPORT=smtp`, `SMTP_HOST=smtp-relay.brevo.com`, `SMTP_USER`, `SMTP_PASS` (SMTP key), verified `EMAIL_FROM` sender.
 4. `FRONTEND_URL`, `API_URL`, `CORS_ORIGINS` set to the deployed hostnames.
 5. Strong `JWT_SECRET`, real `ADMIN_EMAIL` / `ADMIN_PASSWORD`.
 6. Deploy the site with `NEXT_PUBLIC_API_URL` and `NEXT_PUBLIC_SITE_URL`.
-7. Place a test order with card `4242 4242 4242 4242` while still on Stripe test keys, confirm the webhook marks it paid and both emails arrive, then switch to live keys.
+7. Place a test order against the Clover sandbox merchant, confirm the webhook marks it paid and both emails arrive, then switch to `CLOVER_ENVIRONMENT=production` with the live values.

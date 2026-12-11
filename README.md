@@ -1,6 +1,6 @@
 # Green Hands African Restaurant - Backend API
 
-Node 22 + Express 5 + TypeScript + MongoDB (Mongoose). Payments through Stripe Checkout.
+Node 22 + Express 5 + TypeScript + MongoDB (Mongoose). Payments through Clover Hosted Checkout (Stripe also supported). Restaurant setup: [docs/CLOVER_SETUP.md](docs/CLOVER_SETUP.md).
 The API contract the Next.js site builds against is in [docs/API.md](docs/API.md). Every setting is explained in [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md).
 
 ## Quick start
