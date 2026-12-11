@@ -144,7 +144,7 @@ h2 em { color: var(--gold-text); font-weight: 600; font-style: italic; }
 .open-dot { width: 7px; height: 7px; background: var(--gold); border-radius: 50%; box-shadow: 0 0 0 4px rgba(219, 165, 42, 0.13); animation: dot-halo 2.4s ease-in-out infinite; }
 .open-dot.is-closed { background: #d9a27a; box-shadow: 0 0 0 4px rgba(217, 162, 122, 0.15); animation: none; }
 .hero-visual { position: relative; width: min(100%, 520px); margin-inline: auto; }
-.hero-photo { width: 92%; overflow: visible; border-radius: 10px 10px 100px 10px; box-shadow: 0 22px 50px rgba(0, 0, 0, 0.2); transform: rotate(2deg); transition: transform 0.6s var(--ease), box-shadow 0.6s var(--ease); }
+.hero-photo { width: 100%; overflow: visible; border-radius: 10px 10px 100px 10px; box-shadow: 0 22px 50px rgba(0, 0, 0, 0.2); transition: transform 0.6s var(--ease), box-shadow 0.6s var(--ease); }
 .hero-photo:hover { transform: rotate(0.8deg) translateY(-4px); box-shadow: 0 28px 60px rgba(0, 0, 0, 0.28); }
 .hero-photo img { border-radius: 10px 10px 100px 10px; }
 .hero-photo:hover img { transform: scale(1.03); }
@@ -213,7 +213,6 @@ h2 em { color: var(--gold-text); font-weight: 600; font-style: italic; }
 .favorite-label > span:last-child span { color: var(--green); font-size: 14px; transition: transform 0.3s var(--ease); }
 .favorite-card:hover .favorite-label > span:last-child span { transform: translateY(-2px) scale(1.2); }
 .home-order { position: relative; overflow: hidden; padding: 68px 0; color: white; background: radial-gradient(ellipse at 85% 0, rgba(219, 165, 42, 0.22), transparent 42%), var(--orange-deep); }
-.home-order::after { position: absolute; top: -42px; right: 8%; width: 150px; height: 150px; content: "\2733"; color: rgba(227, 181, 82, 0.16); font-size: 150px; line-height: 1; animation: mark-drift 8s ease-in-out infinite alternate; pointer-events: none; }
 .home-order-inner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
 .home-order h2 { margin: 0; color: white; font-size: clamp(36px, 5vw, 58px); }
 .home-order .eyebrow { color: var(--gold); }
@@ -478,6 +477,28 @@ h2 em { color: var(--gold-text); font-weight: 600; font-style: italic; }
 .spinner { width: 18px; height: 18px; border: 2px solid rgba(111, 53, 16, 0.2); border-top-color: var(--orange); border-radius: 50%; animation: spin 0.8s linear infinite; }
 
 /* ---------- Breakpoints ---------- */
+@media (max-width: 679px) {
+  .container { width: calc(100% - 32px); }
+  .section-pad { padding-block: clamp(58px, 14vw, 70px); }
+  .hero-grid { gap: 26px; padding-top: clamp(48px, 12vw, 58px); padding-bottom: clamp(46px, 11vw, 56px); }
+  .hero-sticker { right: 4px; bottom: 18px; width: 82px; height: 82px; border-width: 4px; font-size: 9px; }
+  .hero-sticker strong { font-size: 13px; }
+  .hero-sticker > span { font-size: 15px; }
+  .page-hero-inner { padding-top: clamp(48px, 12vw, 62px); padding-bottom: clamp(48px, 12vw, 62px); }
+  .page-hero h1 { font-size: clamp(38px, 11vw, 56px); letter-spacing: -1.5px; }
+  .gallery-hero .page-hero-mark { display: none; }
+  .gallery-heading { margin-bottom: 22px; }
+  .gallery-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .gallery-grid > li:first-child { grid-column: auto; }
+  .gallery-grid > li:first-child .photo-slot { aspect-ratio: 4 / 3; }
+  .gallery-tile .photo-slot { min-height: 0; }
+  .gallery-tile-label { padding: 14px; font-size: 13px; }
+  .gallery-tile-label > span { display: none; }
+  .filter-chips button { min-height: 44px; }
+  .lightbox { padding: 12px; }
+  .lightbox-close { top: 12px; right: 12px; }
+  .home-order { padding: 54px 0; }
+}
 @media (min-width: 680px) {
   :root { --header-h: 83px; }
   .container { width: min(1160px, calc(100% - 64px)); }
@@ -534,8 +555,8 @@ h2 em { color: var(--gold-text); font-weight: 600; font-style: italic; }
   .menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .menu-card .menu-photo { aspect-ratio: 1 / 1; }
   .menu-description { min-height: 58px; }
-  .hero-grid { grid-template-columns: 1fr 0.9fr; }
-  .hero-visual { width: 92%; }
+  .hero-grid { grid-template-columns: 1fr 1.1fr; }
+  .hero-visual { width: 100%; }
 }
 @media (min-width: 1200px) {
   .hero h1 span { white-space: nowrap; }
