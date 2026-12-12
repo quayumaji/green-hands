@@ -43,8 +43,8 @@ Stripe needs the restaurant's business details and bank account entered in the S
 
 | Variable | Local | Production |
 | --- | --- | --- |
-| `FRONTEND_URL` | `http://localhost:3000` | `https://www.greenhands.example` (the deployed Next.js site). Used for Stripe success/cancel redirects and email links. |
-| `API_URL` | `http://localhost:4000` | `https://api.greenhands.example` |
+| `FRONTEND_URL` | `http://localhost:3000` | `https://www.green-hands-african-resturant.com` (the deployed Next.js site). Used for Stripe success/cancel redirects and email links. |
+| `API_URL` | `http://localhost:4000` | `https://api.green-hands-african-resturant.com` |
 | `CORS_ORIGINS` | `http://localhost:3000,http://127.0.0.1:3000` | The deployed site origin(s), comma-separated, no trailing slashes. |
 
 ### Admin login
@@ -95,8 +95,8 @@ Opening hours themselves live in `src/config/restaurant.ts`.
 
 | Variable | Local | Production |
 | --- | --- | --- |
-| `NEXT_PUBLIC_API_URL` | `http://localhost:4000` | `https://api.greenhands.example` |
-| `NEXT_PUBLIC_SITE_URL` | `http://localhost:3000` | `https://www.greenhands.example` (canonical URLs, sitemap, Open Graph) |
+| `NEXT_PUBLIC_API_URL` | `http://localhost:4000` | `https://api.green-hands-african-resturant.com` |
+| `NEXT_PUBLIC_SITE_URL` | `http://localhost:3000` | `https://www.green-hands-african-resturant.com` (canonical URLs, sitemap, Open Graph) |
 
 ## Minimal production checklist
 
