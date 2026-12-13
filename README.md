@@ -10,15 +10,24 @@ Next.js 16 (App Router, React 19, TypeScript) site for Green Hands African Resta
 
 ```bash
 npm install
-cp .env.example .env.local      # NEXT_PUBLIC_API_URL=http://localhost:4000
-npm run dev                     # http://localhost:3000
+npm run dev
 ```
 
-Start the API first (`cd ../green-hands-backend && npm run dev`). If the API is unreachable the site still renders every page from the offline snapshot in `src/data/fallback.ts`, with ordering disabled and a notice on the menu.
+Open http://localhost:3000 in your browser.
+
+PowerShell users can copy the example environment file if they need to change API settings:
+
+```powershell
+Copy-Item .env.example .env.local
+npm run dev
+```
+
+The API is optional for initial viewing. If `NEXT_PUBLIC_API_URL` is unreachable, the site renders from the offline snapshot in `src/data/fallback.ts`. For live menu and checkout features, start the API first (`cd ../green-hands-backend && npm run dev`).
 
 | Script              | What it does                 |
 | ------------------- | ---------------------------- |
 | `npm run dev`       | Dev server with Turbopack    |
+| `npm run dev:all`   | Dev server accessible on the local network |
 | `npm run build`     | Production build             |
 | `npm start`         | Serve the production build   |
 | `npm run typecheck` | `tsc --noEmit`               |

@@ -112,7 +112,7 @@ export const FALLBACK_MENU: Menu = {
         item("fallback-fast-food", "chicken-wings", "Chicken Wings", 799, "Fried chicken wings tossed with your choice of BBQ or buffalo sauce.", "/images/image-4.jpeg", "Seasoned chicken wings grilling over charcoal", { optionGroups: [group("Sauce", ["BBQ", "Buffalo"])] }),
         item("fallback-fast-food", "shawarma", "Shawarma", 1499, "Chicken with cabbage, carrot, mayonnaise, ketchup, and lemon juice.", "/images/image-5.jpeg", "Chicken shawarma wraps filled with chicken, vegetables, and creamy sauce"),
         item("fallback-fast-food", "quesadillas", "Quesadillas", 1499, "Cheddar cheese with your choice of chicken or steak, served with sour cream and salsa.", "/images/image-6.jpeg", "Stacked quesadillas with melted cheese, peppers, and a savory filling", { optionGroups: [group("Protein", ["Chicken", "Steak"])] }),
-        item("fallback-fast-food", "vegetable-quesadillas", "Vegetable Quesadillas", 1499, "Cheddar, tomatoes, onions, green and red peppers, served with sour cream and salsa.", "/images/image-7.jpeg", "Vegetable quesadillas stacked with peppers, corn, beans, and melted cheese", { dietaryLabels: ["vegetarian"] }),
+        item("fallback-fast-food", "vegetable-quesadillas", "Vegetable Quesadillas", 1499, "Cheddar, tomatoes, onions, green and red peppers, served with sour cream and salsa.", "/images/WhatsApp Image 2026-11-23 at 14.27.23.jpeg", "Vegetable quesadillas stacked with peppers and melted cheese", { dietaryLabels: ["vegetarian"] }),
       ],
     },
     {
@@ -151,7 +151,7 @@ export const FALLBACK_MENU: Menu = {
       items: [
         item("fallback-extras", "moin-moin", "Moin Moin", 500, "A savory, steamed bean pudding.", "/images/image-15.jpeg", "Steamed Moin Moin bean pudding wrapped in leaves", { dietaryLabels: ["vegetarian"] }),
         item("fallback-extras", "plantain", "Plantain / Dodo", 299, "Sweet plantains, fried until golden.", "/images/image-14.jpeg", "Golden fried plantain slices", { dietaryLabels: ["vegetarian", "vegan"] }),
-        item("fallback-extras", "beans", "Beans", 399, "A hearty side of beans.", "", "A side of beans", { dietaryLabels: ["vegetarian"] }),
+        item("fallback-extras", "beans", "Beans", 399, "A hearty side of beans.", "/images/image-20.jpeg", "A hearty serving of seasoned beans", { dietaryLabels: ["vegetarian"] }),
         item("fallback-extras", "iyan", "Iyan", 199, "Pounded yam.", "/images/image-18.jpeg", "White pounded yam being stirred in a bowl", { dietaryLabels: ["vegetarian", "vegan"] }),
         item("fallback-extras", "amala", "Amala", 199, "A soft, traditional yam-flour swallow.", "/images/image-16.jpeg", "Portions of Amala, a traditional yam-flour swallow", { dietaryLabels: ["vegetarian", "vegan"] }),
         item("fallback-extras", "eba", "Eba", 199, "A classic garri swallow.", "/images/image-17.jpeg", "Golden Eba portions served on a plate", { dietaryLabels: ["vegetarian", "vegan"] }),
@@ -162,16 +162,24 @@ export const FALLBACK_MENU: Menu = {
   ],
 };
 
+export const LOCAL_GALLERY_IMAGES: Gallery["images"] = [
+  { id: "gh-interior-1", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.56%20(1).jpeg", alt: "Dining table and chairs in the Green Hands dining room", caption: "A place at our table", category: "interior" },
+  { id: "gh-interior-2", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.56%20(2).jpeg", alt: "Restaurant table and seating by the wall", caption: "Inside Green Hands", category: "interior" },
+  { id: "gh-interior-3", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.56.jpeg", alt: "Dining room with tables and colorful chairs", caption: "Come on in", category: "interior" },
+  { id: "gh-interior-4", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20(1).jpeg", alt: "Restaurant dining area with orange chairs", caption: "Our dining room", category: "interior" },
+  { id: "gh-interior-5", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20(2).jpeg", alt: "Counter seating inside the restaurant", caption: "Pull up a seat", category: "interior" },
+  { id: "gh-interior-6", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20(3).jpeg", alt: "Dining tables and red chairs inside Green Hands", caption: "A warm welcome", category: "interior" },
+  { id: "gh-interior-7", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20(4).jpeg", alt: "Dining tables and chairs in the restaurant", caption: "Gather around", category: "interior" },
+  { id: "gh-interior-8", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20(5).jpeg", alt: "Restaurant seating and dining tables", caption: "Room for everyone", category: "interior" },
+  { id: "gh-interior-9", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20(6).jpeg", alt: "Dining table and chairs in a cozy corner", caption: "A cozy corner", category: "interior" },
+  { id: "gh-interior-10", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57%20(7).jpeg", alt: "Dining table with teal chairs by the window", caption: "Settle in", category: "interior" },
+  { id: "gh-interior-11", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-22%20at%2015.54.57.jpeg", alt: "Restaurant table and seating area", caption: "Made for sharing", category: "interior" },
+  { id: "gh-interior-12", url: "/images/green-hands-image/WhatsApp%20Image%202026-11-28%20at%2020.08.23.jpeg", alt: "Dining room with bright orange chairs and tables", caption: "Welcome to Green Hands", category: "interior" },
+];
+
 export const FALLBACK_GALLERY: Gallery = {
-  categories: ["interior", "dishes", "events", "customers"],
-  images: [
-    { id: "g1", url: "/images/image-1.jpg", alt: "Jollof rice with peppers, grilled fish, and skewers", caption: "Jollof rice, grilled fish & sides", category: "dishes" },
-    { id: "g2", url: "/images/image-8.jpeg", alt: "Jollof rice cooked with red and green peppers", caption: "Jollof Rice", category: "dishes" },
-    { id: "g3", url: "/images/image-9.jpeg", alt: "Ofada rice served with spicy stew, assorted meats, and an egg", caption: "Ofada Rice & Stew", category: "dishes" },
-    { id: "g4", url: "/images/image-12.jpeg", alt: "Egusi soup with leafy greens and assorted meats", caption: "Egusi", category: "dishes" },
-    { id: "g5", url: "/images/image-13.jpeg", alt: "Spinach Efo Riro simmered with peppers and assorted meats", caption: "Efo Riro", category: "dishes" },
-    { id: "g6", url: "/images/image-2.jpg", alt: "Loaded fries with melted cheese and grilled onions", caption: "Mega Fries", category: "dishes" },
-  ],
+  categories: ["interior"],
+  images: LOCAL_GALLERY_IMAGES,
 };
 
 /** Hero, favorites and story photos that live in this repo (not managed by the API). */
@@ -180,5 +188,5 @@ export const SITE_PHOTOS = {
   jollof: { src: "/images/image-8.jpeg", alt: "Jollof rice cooked with red and green peppers", label: "Jollof Rice" },
   egusi: { src: "/images/image-12.jpeg", alt: "Egusi soup with leafy greens and assorted meats", label: "Egusi" },
   megaFries: { src: "/images/image-3.jpeg", alt: "Loaded fries topped with melted cheese, bacon, and green onions", label: "Mega Fries" },
-  about: { src: "", alt: "The Green Hands family and restaurant kitchen", label: "Your restaurant or kitchen photo" },
+  about: { src: "/images/adrian-kusznirewicz-5p39gxIq2oE-unsplash.jpg", alt: "A cook preparing food in a restaurant kitchen", label: "Behind the scenes in the kitchen" },
 };

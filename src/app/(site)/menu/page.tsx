@@ -87,9 +87,9 @@ export default async function MenuPage() {
               </section>
             ))}
           </div>
-          <p className="menu-note">
+          <Reveal as="p" className="menu-note">
             Some dishes contain common allergens. Menu descriptions are not a guarantee of allergen-free preparation. <Link href="/contact">Contact us</Link> with questions before ordering.
-          </p>
+          </Reveal>
         </div>
       </section>
     </>

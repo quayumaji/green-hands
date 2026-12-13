@@ -4,7 +4,8 @@
   "private": true,
   "description": "Green Hands African Restaurant website (Next.js)",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --hostname 127.0.0.1",
+    "dev:all": "next dev --hostname 0.0.0.0",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit"

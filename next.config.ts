@@ -4,6 +4,7 @@ import path from "node:path";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   turbopack: { root: path.resolve(__dirname) },
+  devIndicators: false,
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],

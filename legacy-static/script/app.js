@@ -76,8 +76,12 @@
     }
     const footer = document.querySelector("[data-site-footer]");
     if (footer) {
-      footer.innerHTML = '<div class="container footer-main"><div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark" aria-hidden="true">GH</span><span class="brand-name">GREEN<span>HANDS</span><small>AFRICAN RESTAURANT</small></span></a><p>Honest West and East African food, cooked from scratch and served with a family-kitchen welcome.</p></div><nav class="footer-links" aria-label="Footer navigation"><h2 class="footer-heading">Explore</h2><a href="menu.html">Menu & ordering</a><a href="about.html">Our story</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><section class="footer-contact" aria-labelledby="footer-contact-title"><h2 class="footer-heading" id="footer-contact-title">Come on in</h2><address>' + escapeHtml(data.business.address) + '</address><a class="footer-whatsapp" href="' + escapeHtml(whatsappUrl()) + '" target="_blank" rel="noopener noreferrer" aria-label="Message Green Hands on WhatsApp at ' + escapeHtml(data.business.phone) + '"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M20.1 11.8a8.1 8.1 0 0 1-11.9 7.1L3 20l1.2-4.9a8.1 8.1 0 1 1 15.9-3.3Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.6 8.1c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4 0 .5l-.6.7c-.2.2-.2.4-.1.6.4.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.7.8c.2.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-1.8.6-.6-.1-1.4-.4-2.4-.9-1.2-.7-2.2-1.7-2.8-2.8-.5-.8-.8-1.7-.8-2.3 0-.6.3-1.3.7-1.8Z" fill="currentColor"/></svg><span>WhatsApp</span><span>' + escapeHtml(data.business.phone) + '</span></a><a class="footer-social-link" href="https://www.instagram.com/' + encodeURIComponent(instagramHandle) + '/" target="_blank" rel="noopener noreferrer" aria-label="Visit Green Hands African Restaurant on Instagram, @' + escapeHtml(instagramHandle) + '"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.6" cy="6.6" r="1" fill="currentColor"/></svg><span>@' + escapeHtml(instagramHandle) + '</span></a><p>Tue–Sat · 11 am–8 pm<br>Sun · 11 am–6 pm<br>Mon · Closed</p></section></div><div class="container footer-bottom"><span>© ' + new Date().getFullYear() + ' Green Hands African Restaurant</span><span>Made with care in Glen Burnie, Maryland</span></div>';
+      footer.innerHTML = '<div class="container footer-main"><div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark" aria-hidden="true">GH</span><span class="brand-name">GREEN<span>HANDS</span><small>AFRICAN RESTAURANT</small></span></a><p>Honest West and East African food, cooked from scratch and served with a family-kitchen welcome.</p></div><nav class="footer-links" aria-label="Footer navigation"><h2 class="footer-heading">Explore</h2><a href="menu.html">Menu & ordering</a><a href="about.html">Our story</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><section class="footer-contact" aria-labelledby="footer-contact-title"><h2 class="footer-heading" id="footer-contact-title">Come on in</h2><address>' + escapeHtml(data.business.address) + '</address><a data-business-email aria-label="Email Green Hands African Restaurant"></a><a class="footer-whatsapp" href="' + escapeHtml(whatsappUrl()) + '" target="_blank" rel="noopener noreferrer" aria-label="Message Green Hands on WhatsApp at ' + escapeHtml(data.business.phone) + '"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M20.1 11.8a8.1 8.1 0 0 1-11.9 7.1L3 20l1.2-4.9a8.1 8.1 0 1 1 15.9-3.3Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.6 8.1c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4 0 .5l-.6.7c-.2.2-.2.4-.1.6.4.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.7.8c.2.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-1.8.6-.6-.1-1.4-.4-2.4-.9-1.2-.7-2.2-1.7-2.8-2.8-.5-.8-.8-1.7-.8-2.3 0-.6.3-1.3.7-1.8Z" fill="currentColor"/></svg><span>WhatsApp</span><span>' + escapeHtml(data.business.phone) + '</span></a><a class="footer-social-link" href="https://www.instagram.com/' + encodeURIComponent(instagramHandle) + '/" target="_blank" rel="noopener noreferrer" aria-label="Visit Green Hands African Restaurant on Instagram, @' + escapeHtml(instagramHandle) + '"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.6" cy="6.6" r="1" fill="currentColor"/></svg><span>@' + escapeHtml(instagramHandle) + '</span></a><p>Tue–Sat · 11 am–8 pm<br>Sun · 11 am–6 pm<br>Mon · Closed</p></section></div><div class="container footer-bottom"><span>© ' + new Date().getFullYear() + ' Green Hands African Restaurant</span><span>Made with care in Glen Burnie, Maryland</span></div>';
     }
+    document.querySelectorAll("[data-business-email]").forEach(function (link) {
+      link.href = "mailto:" + data.business.email;
+      link.textContent = data.business.email;
+    });
   }
 
   function renderCartShell() {
@@ -114,7 +118,7 @@
     if (!host) return;
     host.innerHTML = data.gallery.map(function (key, index) {
       const photo = data.photos[key];
-      return '<li><button class="gallery-tile reveal" type="button" data-gallery-photo="' + escapeHtml(key) + '" aria-label="Open photo: ' + escapeHtml(photo.label) + '">' + photoMarkup(photo, index === 0 ? "landscape" : "dish", "") + '<span class="gallery-tile-label">' + escapeHtml(photo.label) + '<span aria-hidden="true">↗</span></span></button></li>';
+      return '<li><button class="gallery-tile reveal" type="button" data-gallery-photo="' + escapeHtml(key) + '" aria-label="Open photo: ' + escapeHtml(photo.label) + '">' + photoMarkup(photo, index === 0 ? "landscape" : "dish", "", false) + '<span class="gallery-tile-label">' + escapeHtml(photo.label) + '<span aria-hidden="true">↗</span></span></button></li>';
     }).join("");
   }
 
@@ -305,11 +309,28 @@
     const toggle = document.querySelector(".mobile-menu-toggle");
     const nav = document.querySelector(".main-nav");
     if (!toggle || !nav) return;
+    function setExpanded(expanded, restoreFocus) {
+      toggle.setAttribute("aria-expanded", String(expanded));
+      toggle.setAttribute("aria-label", expanded ? "Close navigation menu" : "Open navigation menu");
+      nav.classList.toggle("nav-open", expanded);
+      if (restoreFocus) toggle.focus();
+    }
     toggle.addEventListener("click", function () {
       const expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!expanded));
-      toggle.setAttribute("aria-label", expanded ? "Open navigation menu" : "Close navigation menu");
-      nav.classList.toggle("nav-open", !expanded);
+      setExpanded(!expanded, false);
+    });
+    nav.addEventListener("click", function (event) {
+      if (event.target instanceof Element && event.target.closest("a")) setExpanded(false, false);
+    });
+    document.addEventListener("click", function (event) {
+      if (toggle.getAttribute("aria-expanded") !== "true" || !(event.target instanceof Element)) return;
+      if (!nav.contains(event.target) && !toggle.contains(event.target)) setExpanded(false, false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        event.preventDefault();
+        setExpanded(false, true);
+      }
     });
   }
   function setupReveals() {
@@ -318,6 +339,7 @@
       elements.forEach(function (element) { element.classList.add("is-visible"); });
       return;
     }
+    document.documentElement.classList.add("reveal-ready");
     const observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
