@@ -37,7 +37,7 @@ Customer pages live in the `(site)` route group whose layout fetches `/api/resta
 
 ## Offline fallback
 
-`withFallback()` in `src/lib/api.ts` wraps every cacheable read. If the API is down the page renders from `src/data/fallback.ts` with `live = false`: the menu shows "Online ordering paused", Add buttons are disabled, and the footer/contact pages still show correct details. Keep the fallback in sync with the backend seed (`green-hands-backend/src/scripts/seedData.ts`).
+`withFallback()` in `src/lib/api.ts` wraps every cacheable read. If the API is down the page renders from `src/data/fallback.ts` with `live = false`: the menu shows "Online ordering paused", Add buttons are disabled, and the footer/contact pages still show correct details. Keep the fallback in sync with the backend seed (`backend/src/scripts/seedData.ts`).
 
 ## The bag (cart)
 

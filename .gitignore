@@ -7,3 +7,6 @@ out/
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+
+# API build output (backend/.gitignore covers the rest)
+backend/dist/
