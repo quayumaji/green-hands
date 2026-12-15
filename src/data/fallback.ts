@@ -2,7 +2,7 @@ import type { Gallery, Menu, MenuItem, OptionGroup, Restaurant } from "@/lib/typ
 
 /**
  * Snapshot used only when the API cannot be reached, so the site still renders
- * (menu is shown read-only). Keep in sync with green-hands-backend/src/scripts/seedData.ts.
+ * (menu is shown read-only). Keep in sync with backend/src/scripts/seedData.ts.
  */
 
 export const FALLBACK_RESTAURANT: Restaurant = {

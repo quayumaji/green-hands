@@ -233,7 +233,7 @@ export function CheckoutClient({ restaurant }: Props) {
               {submitting ? "Starting secure payment…" : `Pay ${money(totalCents)} securely`} <span aria-hidden="true">→</span>
             </button>
             <p className="checkout-caption">
-              You&apos;ll be taken to our secure payment page{restaurant.paymentsProvider === "stripe" ? " (powered by Stripe)" : ""}. We never see your card details.
+              You&apos;ll be taken to our secure payment page{restaurant.paymentsProvider === "clover" ? " (powered by Clover)" : restaurant.paymentsProvider === "stripe" ? " (powered by Stripe)" : ""}. We never see your card details.
             </p>
           </form>
         )}

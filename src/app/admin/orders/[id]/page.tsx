@@ -162,7 +162,7 @@ export default function OrderDetailPage() {
               </dd>
             </dl>
             <p className="checkout-caption" style={{ marginTop: 10 }}>
-              Refunds are issued from the Stripe dashboard; the webhook marks the order refunded.
+              {order.payment.provider === "clover" ? "Refunds are issued from the Clover dashboard (Transactions). Cancel the order here afterwards so the board stays accurate." : "Refunds are issued from the Stripe dashboard; the webhook marks the order refunded."}
             </p>
           </section>
           <section className="admin-panel">

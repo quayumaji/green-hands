@@ -1,10 +1,10 @@
 # Green Hands African Restaurant - Website
 
-Next.js 16 (App Router, React 19, TypeScript) site for Green Hands African Restaurant, Glen Burnie, MD. Customers browse the menu, build a bag, choose a pickup time and pay online through the `green-hands-backend` API and Stripe Checkout. Staff manage orders, the menu, the gallery and the inbox at `/admin`.
+Next.js 16 (App Router, React 19, TypeScript) site for Green Hands African Restaurant, Glen Burnie, MD. Customers browse the menu, build a bag, choose a pickup time and pay online through the API in `backend/` and Clover Hosted Checkout. Staff manage orders, the menu, the gallery and the inbox at `/admin`.
 
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) – routes, data flow, caching, checkout and order status.
 - [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md) – design tokens, typography, components, motion and responsive rules.
-- API contract: `../green-hands-backend/docs/API.md`.
+- API contract: `backend/docs/API.md`.
 
 ## Run locally
 
@@ -22,7 +22,7 @@ Copy-Item .env.example .env.local
 npm run dev
 ```
 
-The API is optional for initial viewing. If `NEXT_PUBLIC_API_URL` is unreachable, the site renders from the offline snapshot in `src/data/fallback.ts`. For live menu and checkout features, start the API first (`cd ../green-hands-backend && npm run dev`).
+The API is optional for initial viewing. If `NEXT_PUBLIC_API_URL` is unreachable, the site renders from the offline snapshot in `src/data/fallback.ts`. For live menu and checkout features, start the API first (`cd backend && npm run dev`).
 
 | Script              | What it does                 |
 | ------------------- | ---------------------------- |
@@ -48,8 +48,8 @@ src/
     (site)/            customer pages; its layout adds the header, cart drawer and footer
       page.tsx         Home
       menu/            Menu + /menu/[slug] item deep links
-      checkout/        Pickup time + details; Stripe cancel return
-      order/[id]/      Confirmation / status; Stripe success return + email link
+      checkout/        Pickup time + details; payment cancel return
+      order/[id]/      Confirmation / status; payment success return + email link
       about/ gallery/ contact/
     admin/             staff dashboard (login, board, orders, menu, gallery, messages) + admin.css
     sitemap.ts robots.ts not-found.tsx globals.css

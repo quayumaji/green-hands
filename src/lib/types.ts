@@ -1,4 +1,4 @@
-/** Shapes returned by green-hands-backend. Money is integer cents; instants are ISO-8601 UTC strings. */
+/** Shapes returned by the API in backend/. Money is integer cents; instants are ISO-8601 UTC strings. */
 
 export type DietaryLabel = "vegetarian" | "vegan" | "spicy" | "gluten-free" | "halal" | "contains-nuts";
 
@@ -80,7 +80,7 @@ export interface Restaurant {
   pickup: { leadMinutes: number; slotMinutes: number; maxDaysAhead: number };
   taxRate: number;
   currency: string;
-  paymentsProvider: "stripe" | "mock";
+  paymentsProvider: "clover" | "stripe" | "mock";
 }
 
 export interface PickupSlot {
@@ -152,7 +152,7 @@ export interface Order {
 }
 
 export interface Checkout {
-  provider: "stripe" | "mock";
+  provider: "clover" | "stripe" | "mock";
   url: string;
   expiresAt: string | null;
 }

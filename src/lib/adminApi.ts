@@ -14,7 +14,7 @@ export interface AdminUser {
 
 export interface AdminOrder extends Order {
   payment: {
-    provider: "stripe" | "mock";
+    provider: "clover" | "stripe" | "mock";
     status: "unpaid" | "paid" | "failed" | "refunded";
     checkoutSessionId: string | null;
     paymentIntentId: string | null;
